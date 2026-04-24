@@ -1,0 +1,17 @@
+{
+  "viewingKeys": [
+    {
+      "id": "vkr_mob2dxjq_dcaa588c",
+      "signature": "sig_mob2dxjq_19daa40c",
+      "viewingKey": "vk_mob2dxjq_2a17d576",
+      "amount": "100",
+      "token": "USDC",
+      "sender": "wallet_sender_1",
+      "recipient": "wallet_recipient_1",
+      "memo": "allowance",
+      "timestamp": 1776923523350
+    }
+  ],
+  "paymentLinks": [],
+  "schedules": []
+}

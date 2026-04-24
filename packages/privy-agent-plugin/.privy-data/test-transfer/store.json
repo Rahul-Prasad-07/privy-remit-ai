@@ -1,0 +1,28 @@
+{
+  "viewingKeys": [
+    {
+      "id": "vkr_mo9jeumf_9527a35e",
+      "signature": "sig_mo9jeumf_eb3d68dc",
+      "viewingKey": "vk_mo9jeumf_1699676c",
+      "amount": "100",
+      "token": "USDC",
+      "sender": "wallet_sender_1",
+      "recipient": "wallet_recipient_1",
+      "memo": "allowance",
+      "timestamp": 1776831187335
+    },
+    {
+      "id": "vkr_mo9jgyru_d192e81a",
+      "signature": "sig_mo9jgyru_30fb10ae",
+      "viewingKey": "vk_mo9jgyru_2135cc94",
+      "amount": "100",
+      "token": "USDC",
+      "sender": "wallet_sender_1",
+      "recipient": "wallet_recipient_1",
+      "memo": "allowance",
+      "timestamp": 1776831286026
+    }
+  ],
+  "paymentLinks": [],
+  "schedules": []
+}

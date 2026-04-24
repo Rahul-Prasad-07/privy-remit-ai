@@ -1,0 +1,59 @@
+{
+  "viewingKeys": [
+    {
+      "id": "vkr_mocdxzue_1a8cbdd2",
+      "signature": "sig_1777003401398_fvlx8k",
+      "viewingKey": "vk_1777003401398_6z0pds",
+      "amount": "100",
+      "token": "USDC",
+      "sender": "wallet_sender_1",
+      "recipient": "wallet_recipient_1",
+      "memo": "allowance",
+      "timestamp": 1777003401398
+    },
+    {
+      "id": "vkr_mocdxzuh_5103c911",
+      "signature": "sig_1777003401401_a1cegk",
+      "viewingKey": "vk_1777003401401_9s6p14",
+      "amount": "20",
+      "token": "USDC",
+      "sender": "wallet_sender_3",
+      "recipient": "wallet_recipient_3",
+      "timestamp": 1777003401401,
+      "scheduleId": "sched_mocdxzug_04a7f9db"
+    }
+  ],
+  "paymentLinks": [
+    {
+      "linkId": "plink_mocdxzuf_4a68aff6",
+      "fundingSignature": "sig_1777003401399_5r8jly",
+      "viewingKey": "vk_1777003401399_yq5kjz",
+      "amount": "42",
+      "token": "USDC",
+      "message": "gift",
+      "status": "active",
+      "oneTimeAddress": "link_1777003401399_ax3bzs",
+      "claimCodeHash": "7f025e672cb00e9207d95257abb0707286eaf9c25933c0b75c889df6df56793e",
+      "createdAt": "2026-04-24T04:03:21.399Z"
+    }
+  ],
+  "schedules": [
+    {
+      "scheduleId": "sched_mocdxzug_04a7f9db",
+      "sender": "wallet_sender_3",
+      "recipient": "wallet_recipient_3",
+      "amount": 20,
+      "token": "USDC",
+      "frequency": "weekly",
+      "nextPaymentDate": "2026-05-08T04:03:21.400Z",
+      "status": "active",
+      "executionLog": [
+        {
+          "signature": "sig_1777003401401_a1cegk",
+          "viewingKey": "vk_1777003401401_9s6p14",
+          "timestamp": 1777003401401
+        }
+      ]
+    }
+  ]
+}

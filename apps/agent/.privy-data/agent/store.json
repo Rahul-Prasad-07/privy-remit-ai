@@ -1,0 +1,16 @@
+{
+  "viewingKeys": [
+    {
+      "id": "vkr_mo9jjxlk_54f99189",
+      "signature": "sig_mo9jjxlk_09007553",
+      "viewingKey": "vk_mo9jjxlk_0ff39809",
+      "amount": "50",
+      "token": "USDC",
+      "sender": "wallet_sender_1",
+      "recipient": "wallet_recipient_9",
+      "timestamp": 1776831424472
+    }
+  ],
+  "paymentLinks": [],
+  "schedules": []
+}

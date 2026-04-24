@@ -1,0 +1,31 @@
+{
+  "viewingKeys": [
+    {
+      "id": "vkr_mo9kj0q5_fb64faa5",
+      "signature": "sig_mo9kj0q5_fac06c5e",
+      "viewingKey": "vk_mo9kj0q5_c1c230bd",
+      "amount": "100",
+      "token": "USDC",
+      "sender": "wallet_sender_1",
+      "recipient": "wallet_recipient_1",
+      "memo": "allowance",
+      "timestamp": 1776833061485
+    }
+  ],
+  "paymentLinks": [
+    {
+      "linkId": "plink_mo9kj0q9_14831590",
+      "fundingSignature": "sig_mo9kj0q9_e4e6eade",
+      "viewingKey": "vk_mo9kj0q9_bc68e467",
+      "amount": "42",
+      "token": "USDC",
+      "message": "gift",
+      "status": "claimed",
+      "oneTimeAddress": "linkaddr_mo9kj0q9_4fc0246f",
+      "claimCodeHash": "43ebc9d8266b1d7ab795e235e56d8cdac3cdcabc004ea1d324d84e1d9081fe63",
+      "createdAt": "2026-04-22T04:44:21.489Z",
+      "claimedAt": "2026-04-22T04:44:21.490Z"
+    }
+  ],
+  "schedules": []
+}

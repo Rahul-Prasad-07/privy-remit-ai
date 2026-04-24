@@ -1,0 +1,20 @@
+{
+  "name": "privy-remit-ai",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Privacy-first AI payment stack on Solana with Umbra-ready plugin architecture",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w apps/web",
+    "build": "npm run build -ws --if-present",
+    "typecheck": "npm run typecheck -ws --if-present",
+    "test": "npm run test -ws --if-present",
+    "lint": "npm run lint -ws --if-present"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
